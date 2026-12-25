@@ -1,7 +1,7 @@
 class Openfd < Formula
   desc "lsof that answers instantly: fast, streaming file-descriptor scanner for Linux"
   homepage "https://github.com/saromanov/openfd"
-  version "0.1.0"
+  version "0.4.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   livecheck do
@@ -12,11 +12,11 @@ class Openfd < Formula
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/saromanov/openfd/releases/download/v#{version}/openfd-x86_64-linux"
-      sha256 "78b785a3b83bedc29256aa3c9965a04947b8b0b3f27d75a2713ced3cdc0bfd5e"
+      sha256 "df5cde744a2a091982f5d2ddc13510ed576e802cbc61d48c443dab607b952c45"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/saromanov/openfd/releases/download/v#{version}/openfd-aarch64-linux"
-      sha256 "f5d0f9bfaebd1d306e084acc3c2b917730cc9fb493be238362257dfec1d85734"
+      sha256 "ee887f80b2e3cd34a4d0d4fd41c2e32d41d2cb4996626d328b929f5bbe67f2d0"
     end
   end
 
